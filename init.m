@@ -1,7 +1,7 @@
 project_root = fileparts(mfilename('fullpath'));
 
 addpath(fullfile(project_root, 'data'));
-addpath(fullfile(project_root, 'function'));
+addpath(fullfile(project_root, 'functions'));
 addpath(fullfile(project_root, 'lib'));
 addpath(fullfile(project_root, 'models'));
 addpath(fullfile(project_root, 'results'));
