@@ -1,0 +1,10 @@
+*slxc
+*autosave
+*.asv
+*.mev
+
+.Ds_Store
+
+data/raw
+
+results/*.mat
