@@ -1,0 +1,62 @@
+{
+  "site": "Crow",
+  "lat": 45.388,
+  "lng": -75.696,
+  "date": "2016-03-18",
+  "buildings": [
+    {
+      "zone": "Zone1_Academic",
+      "building_id": "Crow_education_Keisha"
+    },
+    {
+      "zone": "Zone2_Lab",
+      "building_id": "Crow_education_Omer"
+    },
+    {
+      "zone": "Zone3_DormAux",
+      "building_id": "Crow_education_Winston"
+    }
+  ],
+  "closure_used_next_day_00h": true,
+  "raw_stats": {
+    "P_peak_kW": 1223.47,
+    "Q_peak_kW": 681.42,
+    "HPR_real": 0.557,
+    "P_zone_peaks_kW": [
+      402.96,
+      539.5,
+      287.0
+    ],
+    "Q_zone_peaks_kW": [
+      180.08,
+      287.72,
+      232.62
+    ]
+  },
+  "scaled_ieee33_stats": {
+    "IEEE33_nominal_P_kW": 3715.0,
+    "P_tot_peak_kW": 3695.02,
+    "P_tot_min_kW": 2044.64,
+    "scale_ratio": 3.0201,
+    "Q_tot_peak_kW": 2057.98,
+    "Q_tot_min_kW": 1288.79,
+    "Q_design_H4_H5_H6_kW": [
+      543.88,
+      868.96,
+      702.53
+    ],
+    "Q_shares_H4_H5_H6": [
+      0.2571,
+      0.4108,
+      0.3321
+    ],
+    "HPR_scaled": 0.557
+  },
+  "weather_stats": {
+    "G_peak_Wm2": 750.35,
+    "T_amb_min_C": -3.9,
+    "T_amb_mean_C": -0.21,
+    "T_amb_max_C": 2.7,
+    "BDG2_vs_NASA_T2M_MAE_C": 2.34
+  }
+}
