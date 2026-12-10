@@ -2,9 +2,10 @@
 *autosave
 *.asv
 *.mev
+slprj/
 
+.DS_Store
 .Ds_Store
 
 data/raw
-
 results/*.mat
